@@ -1,7 +1,7 @@
 ### @adventure.path() Decorator
 
 
-# Please note that this article is assuming that you have created a class called "adventure" using the "TextAdventure" class.
+**** Please note that this article is assuming that you have created a class called "adventure" using the "TextAdventure" class.
 
 The `@adventure.path()` decorator is a powerful tool used in programming text-based adventure games. It allows developers to define different paths, rooms, or sections within their codebase, facilitating the creation of complex interactive narratives.
 
