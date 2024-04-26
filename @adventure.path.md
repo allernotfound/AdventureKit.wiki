@@ -64,5 +64,5 @@ def explore_forest():
     # If the player chooses to enter the cave:
     adventure.gotoPath("dark_cave") # Call the dark_cave path function
     # If the player chooses to stay in the clearing:
-    forest_clearing("dark_cave")  # Call the forest_clearing path function
+    adventure.gotoPath("dark_cave")  # Call the forest_clearing path function
 ```
